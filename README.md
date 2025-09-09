@@ -72,7 +72,7 @@ If you're a developer exploring the code, follow the setup below.
 
 1. **Clone the Repository**:
    ```
-   git clone https://github.com/BrightsSolution/PlugnBot.git
+   git clone https://github.com/Brights-Solution/PlugnBot
    cd PlugnBot
    ```
 
